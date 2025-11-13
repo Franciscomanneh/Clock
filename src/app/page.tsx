@@ -5,7 +5,7 @@ export default function Home() {
     <div className="flex flex-col items-center justify-center min-h-screen bg-background text-foreground p-4 font-body">
       <header className="absolute top-8 text-center">
         <h1 className="text-3xl md:text-4xl font-bold text-foreground/80 tracking-wider font-headline">
-          ChronoGlow
+          Gambian Time
         </h1>
       </header>
       <main className="flex flex-col items-center justify-center flex-grow w-full">
