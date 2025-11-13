@@ -6,18 +6,20 @@ const formatTimeUnit = (unit: number) => unit.toString().padStart(2, '0');
 
 function ClockSkeleton() {
     return (
-        <div className="flex flex-col items-center font-headline animate-pulse">
-            <div className="flex items-end gap-2 md:gap-4">
-                <div className="flex items-center text-6xl md:text-9xl font-bold text-primary/50 tabular-nums">
-                    <span>00</span>
-                    <span className="mx-1 mb-2 text-5xl md:text-7xl md:mb-3">:</span>
-                    <span>00</span>
-                    <span className="mx-1 mb-2 text-5xl md:text-7xl md:mb-3">:</span>
-                    <span>00</span>
+        <div className="flex flex-col items-center justify-center font-headline animate-pulse w-72 h-72 md:w-96 md:h-96 rounded-full border-4 border-primary/10 bg-background/20 shadow-lg">
+            <div className="flex flex-col items-center">
+                <div className="flex items-end gap-2 md:gap-4">
+                    <div className="flex items-center text-6xl md:text-9xl font-bold text-primary/50 tabular-nums">
+                        <span>00</span>
+                        <span className="mx-1 mb-2 text-5xl md:text-7xl md:mb-3">:</span>
+                        <span>00</span>
+                        <span className="mx-1 mb-2 text-5xl md:text-7xl md:mb-3">:</span>
+                        <span>00</span>
+                    </div>
+                    <span className="text-2xl md:text-4xl font-medium text-accent/50 mb-1 md:mb-3">PM</span>
                 </div>
-                <span className="text-2xl md:text-4xl font-medium text-accent/50 mb-1 md:mb-3">PM</span>
+                <p className="text-lg md:text-2xl text-accent/50 mt-2">Loading date...</p>
             </div>
-            <p className="text-lg md:text-2xl text-accent/50 mt-2">Loading date...</p>
         </div>
     );
 }
@@ -54,7 +56,7 @@ export function Clock() {
   });
 
   return (
-    <div key={currentTime.getTime()} className="flex flex-col items-center font-headline animate-fade-in" aria-live="polite" aria-atomic="true">
+    <div key={currentTime.getTime()} className="flex flex-col items-center justify-center font-headline animate-fade-in w-72 h-72 md:w-96 md:h-96 rounded-full border-4 border-primary/20 bg-background/30 shadow-2xl backdrop-blur-sm" aria-live="polite" aria-atomic="true">
       <div className="flex items-end gap-2 md:gap-4">
         <div className="flex items-center text-6xl md:text-9xl font-bold text-primary text-glow-primary tabular-nums">
             <span>{formattedHours}</span>
